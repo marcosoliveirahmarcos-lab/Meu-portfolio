@@ -1,4 +1,4 @@
-```javascript
+
 function calcularFatorial(numero) {
 if (numero < 0) return "Número inválido";
 let resultado = 1;
@@ -7,4 +7,4 @@ resultado *= i;
 }
 return resultado;
 }
-​console.log(calcularFatorial(5)); // Deve retornar 120
+console.log(calcularFatorial(5)); // Deve retornar 120
